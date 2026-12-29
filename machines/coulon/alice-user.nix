@@ -63,7 +63,9 @@
       itch
       prismlauncher
       # CGI/CAD
-      pkgsUnstable.prusa-slicer
+      # moved to stable until unstable builds again
+      # pkgsUnstable.prusa-slicer
+      prusa-slicer
       (blender.override {
         cudaSupport = true;
       })

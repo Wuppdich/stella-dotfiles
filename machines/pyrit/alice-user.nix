@@ -16,7 +16,10 @@
       thunderbird
       kitty
       steam
-      pkgsUnstable.prusa-slicer
+      # CGI/CAD
+      # moved to stable until unstable builds again
+      # pkgsUnstable.prusa-slicer
+      prusa-slicer
       openscad-unstable
       vscode
       blender
