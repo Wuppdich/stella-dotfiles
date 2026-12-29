@@ -92,7 +92,7 @@
       pkgsUnstable.vcv-rack
       ardour
       audacity
-      plugdata
+      # plugdata
       roomeqwizard
       # office
       libreoffice
