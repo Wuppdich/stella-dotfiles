@@ -62,6 +62,7 @@
         "roomeqwizard"
         "obsidian"
         "discord"
+        "discord-unwrapped"
         "spotify"
         "bitwig-studio-unwrapped"
         "davinci-resolve"
