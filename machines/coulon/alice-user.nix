@@ -66,9 +66,9 @@
       # moved to stable until unstable builds again
       # pkgsUnstable.prusa-slicer
       prusa-slicer
-      (blender.override {
-        cudaSupport = true;
-      })
+      # (blender.override {
+      #   cudaSupport = true;
+      # })
       # blend file thumbnailer
       (pkgs.writeTextFile {
         name = "blender thumbnails";
