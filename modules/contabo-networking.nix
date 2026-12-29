@@ -7,7 +7,7 @@ let
   cfg = config.networking.contabo;
 
   # Gateway assumed by setting the last byte of the ip to 1
-  mkGateway = address: (elemAt (split "[[:digit:]]{1,3}\/[[:digit:]]{1,2}$" address) 0) + "1";
+  mkGateway = address: (elemAt (split "[[:digit:]]{1,3}/[[:digit:]]{1,2}$" address) 0) + "1";
 in
 {
   options.networking.contabo = {
@@ -20,13 +20,13 @@ in
 
     addrIPv4 = mkOption {
       # half-arsed implementation. posix regex is really annoying >.<
-      type = strMatching "^([[:digit:]]{1,3}.?){4}\/[[:digit:]]{1,2}$";
+      type = strMatching "^([[:digit:]]{1,3}.?){4}/[[:digit:]]{1,2}$";
       example = "192.178.1.64/24";
     };
 
     addrIPv6 = mkOption {
       # half-arsed implementation. posix regex is really annoying >.<
-      type = strMatching "^([[:xdigit:]]{0,4}:?|::){2,8}\/[[:digit:]]{1,2}$";
+      type = strMatching "^([[:xdigit:]]{0,4}:?|::){2,8}/[[:digit:]]{1,2}$";
       example = "12ab:34cd:56ef:78ff::1/64";
     };
 

@@ -113,7 +113,7 @@
       nix_shell = {
         style = "bold fg:black bg:202";
         symbol = " ";
-        format = "[via $symbol$state( \($name\)) ]($style)";
+        format = "[via $symbol$state( ($name)) ]($style)";
       };
       directory = {
         style = "bold fg:black bg:yellow";
@@ -125,11 +125,11 @@
         style = "bold fg:black bg:bg:green";
       };
       git_commit = {
-        format = "[\($hash$tag\) ]($style)";
+        format = "[($hash$tag) ]($style)";
         style = "bold fg:black bg:bg:green";
       };
       git_state = {
-        format = "[\($state( $progress_current/$progress_total)\) ]($style)";
+        format = "[($state( $progress_current/$progress_total)) ]($style)";
         style = "bold fg:black bg:bg:green";
       };
       git_status = {
