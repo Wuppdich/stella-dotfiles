@@ -45,6 +45,14 @@ derivation TARGET=HOST:
 eval TARGET=HOST:
     just flake-path-info . {{ TARGET }}
 
+# evaluates all machines
+full-eval:
+    just flake-path-info . coulon
+    just flake-path-info . egg
+    just flake-path-info . elster
+    just flake-path-info . pyrit
+    just flake-path-info . rabe
+
 # launches nix repl shell of TARGET output
 repl TARGET=HOST:
     nix repl .#nixosConfigurations.{{ TARGET }}
