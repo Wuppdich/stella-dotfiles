@@ -36,6 +36,8 @@ Keys are generated with `age-keygen -o ~/.config/sops/age/keys.txt` (public keys
 ## SSH
 Devices use ssh-keys to access private remote git repos. SSH keys are set with SOPS. (this means a machine needs to be deployed with a developer machine first, otherwise the private repo will be inaccessible).
 
+ssh keys are generated with: `ssh-keygen -C user@server -f keys/server_id`, the private keys are deployed with sops. you need a root (`server_id`) and a user (`user-server_id`) key. we believe the system uses root to access the github repo.
+
 Set a repo's "deploy keys" to the machines (and maybe admins) public key. this limits their access to this repo
 
 ## Private Values
@@ -59,6 +61,11 @@ Within the context of a home-manager module, the `config` attribute contains the
 ### Dataflow:
 Settings defined per user that benefit from system changes (like a window manager) should be enabled within the context of a user module (eg home-manager). Within the system context we should check if any user has the option in question enabled (using anyHome by isableroses https://github.com/isabelroses/dotfiles/blob/90b37e47757b0b1298cbf869f8f373f4d25802f2/modules/flake/lib/validators.nix#L27). That way we avoid enforcing certain defaults or carrying around unnescessary packages.
 
+## nixos deployment process:
+1. have a system with nixos, ssh service and sudo/root access
+2. generate a sops key with `sudo age-keygen -o /var/lib/sops-nix/key.txt` on the server
+3. add the public key to `.sops.yaml`
+    - optionally for development/development: generate the key locally an transfer it, otherwise `.sops.yaml` will need to be updated for every redeployment
 
 ## nixos-anywhere Deployment Process:
 1. launch a system with some kind of linux os and internet access.
