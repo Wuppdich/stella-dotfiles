@@ -65,6 +65,9 @@
         "spotify"
         "bitwig-studio-unwrapped"
         "davinci-resolve"
+        "libnvvm"
+        "cccl"
+        "cuda_crt"
       ];
   };
 }
