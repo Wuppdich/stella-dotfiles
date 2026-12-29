@@ -28,7 +28,11 @@
         values.coulon.binary-cache.public
         values.pyrit.binary-cache.public
       ];
-      experimental-features = "nix-command flakes lix-custom-sub-commands";
+      experimental-features = [
+        "nix-command"
+        "flakes"
+        "lix-custom-sub-commands"
+      ];
     };
   };
 }

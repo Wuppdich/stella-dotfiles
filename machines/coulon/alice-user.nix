@@ -63,10 +63,12 @@
       itch
       prismlauncher
       # CGI/CAD
-      pkgsUnstable.prusa-slicer
-      (blender.override {
-        cudaSupport = true;
-      })
+      # moved to stable until unstable builds again
+      # pkgsUnstable.prusa-slicer
+      prusa-slicer
+      # (blender.override {
+      #   cudaSupport = true;
+      # })
       # blend file thumbnailer
       (pkgs.writeTextFile {
         name = "blender thumbnails";
@@ -90,7 +92,7 @@
       pkgsUnstable.vcv-rack
       ardour
       audacity
-      plugdata
+      # plugdata
       roomeqwizard
       # office
       libreoffice

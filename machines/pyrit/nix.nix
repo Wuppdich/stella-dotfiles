@@ -18,6 +18,7 @@
         "roomeqwizard"
         "obsidian"
         "discord"
+        "discord-unwrapped"
         "spotify"
       ];
   };
