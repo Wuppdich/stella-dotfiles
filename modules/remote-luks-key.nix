@@ -15,19 +15,19 @@ in
     boot.initrd = {
       # driver found by running lshw
       # kernelModules = [ "r8169" ];
-      network = {
-        enable = true;
-        ssh = {
-          enable = true;
-          # hostKeys = [ "SETME" ];
-          authorizedKeys = with values; [
-            coulon.ssh-public.root
-            coulon.ssh-public.alice
-            pyrit.ssh-public.alice
-            pyrit.ssh-public.root
-          ];
-        };
-      };
+      # network = {
+      #   enable = true;
+      #   ssh = {
+      #     enable = true;
+      #     # hostKeys = [ "SETME" ];
+      #     authorizedKeys = with values; [
+      #       coulon.ssh-public.root
+      #       coulon.ssh-public.alice
+      #       pyrit.ssh-public.alice
+      #       pyrit.ssh-public.root
+      #     ];
+      #   };
+      # };
     };
 
     # TODO: add handling for static IPs
