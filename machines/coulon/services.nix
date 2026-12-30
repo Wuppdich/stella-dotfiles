@@ -35,5 +35,6 @@
       enable = true;
       packages = [ pkgs.gcr_4 ];
     };
+    bootvine.enable = true;
   };
 }
