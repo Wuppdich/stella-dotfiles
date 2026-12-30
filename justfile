@@ -79,15 +79,15 @@ build TARGET=HOST:
     just rebuild build {{ TARGET }}
 
 # switch system to flake output of current hostname
-switch PROFILE="":
+switch PROFILE=[]:
     sudo just rebuild switch {{ HOST }} . {{ PROFILE_ARG(PROFILE) }}
 
 # switch system to flake ouput of current hostname, but don't create a boot entry
-test PROFILE="":
+test PROFILE=[]:
     sudo just rebuild test {{ HOST }} . {{ PROFILE_ARG(PROFILE) }}
 
 # build flake ouput of current system and assign it to a boot entry
-boot PROFILE="":
+boot PROFILE=[]:
     sudo just rebuild boot {{ HOST }} . {{ PROFILE_ARG(PROFILE) }}
 
 # deploy flake ouput TARGET on host DESTINATION
