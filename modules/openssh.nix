@@ -6,8 +6,8 @@ in
   services.openssh = {
     enable = mkDefault false;
     settings = {
-      PasswordAuthentication = mkDefault false;
-      PermitRootLogin = mkDefault "no";
+      PasswordAuthentication = false;
+      PermitRootLogin = "no";
     };
   };
 }

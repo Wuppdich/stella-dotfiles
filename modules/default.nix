@@ -9,5 +9,6 @@
     ./remote-luks-key.nix
     ./fail2ban.nix
     ./firmware-update.nix
+    ./openssh.nix
   ];
 }

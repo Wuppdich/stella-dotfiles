@@ -7,7 +7,6 @@
 {
   imports = [
     ../modules
-    ./openssh.nix
     ./nix.nix
     ./pkgs-unstable.nix
     ./private.nix
