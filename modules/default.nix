@@ -10,5 +10,6 @@
     ./fail2ban.nix
     ./firmware-update.nix
     ./openssh.nix
+    ./pkgs-unstable.nix
   ];
 }

@@ -8,7 +8,6 @@
   imports = [
     ../modules
     ./nix.nix
-    ./pkgs-unstable.nix
     ./private.nix
     ./sops.nix
     ./system.nix
