@@ -1,4 +1,5 @@
 set unstable
+set lists
 
 [default]
 [private]
