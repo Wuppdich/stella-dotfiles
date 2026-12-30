@@ -109,13 +109,16 @@ rebuild VERB TARGET FLAKE_PATH="." *ARGS:
         |& nom --json
 
 # prints code stats
-stats:
+stats *ARGS:
     scc \
-        --wide \
         --dryness \
-        --by-file \
-        --sort complexity \
-        --avg-wage 84945
+        --no-cocomo \
+        --no-complexity \
+        --avg-wage 84945 \
+        {{ ARGS }}
+
+# print per file code stats
+file-stats *ARGS="": (stats "--by-file" + ARGS)
 
 # update sops secrets with new keys
 update-secrets:
