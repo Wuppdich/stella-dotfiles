@@ -17,7 +17,7 @@
     useUserPackages = true;
     backupFileExtension = "backup";
     extraSpecialArgs = { inherit inputs; };
-    sharedModules = [ (inputs.self + /modules/packages.nix) ];
+    sharedModules = [ (inputs.self + /modules/home/default.nix) ];
 
     users.alice = import ./alice;
   };

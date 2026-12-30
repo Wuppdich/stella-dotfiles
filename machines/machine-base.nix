@@ -8,9 +8,6 @@
   imports = [
     ../modules
     ./nix.nix
-    ./private.nix
-    ./sops.nix
-    ./system.nix
   ];
 
   time.timeZone = lib.mkDefault "Europe/Berlin";

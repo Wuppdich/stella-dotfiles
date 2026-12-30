@@ -11,8 +11,8 @@ in
       randomizedDelaySec = "3h";
       upgrade = false;
       flake = "github:Wuppdich/stella-dotfiles";
-      operation = mkDefault "boot";
-      allowReboot = mkDefault false;
+      operation = "boot";
+      allowReboot = false;
       rebootWindow = {
         lower = "01:00";
         upper = "05:00";
