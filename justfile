@@ -125,3 +125,7 @@ update-secrets:
 clean-store:
     sudo nix-collect-garbage --delete-older-than 7d
     sudo nix store optimise
+
+# fix nix store
+fix-store:
+    sudo nix-store --verify --check-contents --repair
