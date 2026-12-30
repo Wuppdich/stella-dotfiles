@@ -3,8 +3,12 @@
   modulesPath,
   values,
   inputs,
+  lib,
   ...
 }:
+let
+  inherit (lib) mkForce;
+in
 {
   nixpkgs.hostPlatform = "x86_64-linux";
 
@@ -35,7 +39,7 @@
   services.openssh = {
     enable = true;
     settings = {
-      PermitRootLogin = "prohibit-password";
+      PermitRootLogin = mkForce "prohibit-password";
     };
   };
 
