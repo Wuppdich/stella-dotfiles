@@ -1,6 +1,7 @@
 { ... }:
 {
   imports = [
+    ./universal
     ./secrets
     ./contabo-networking.nix
     ./gnome-desktop.nix
